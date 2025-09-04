@@ -1,0 +1,62 @@
+{
+  "name": "element-plus-nuxt-starter",
+  "private": true,
+  "packageManager": "pnpm@10.14.0",
+  "version": "0.1.0",
+  "description": "Element Plus with Nuxt 3 Minimal Starter",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/element-plus/element-plus-nuxt-starter"
+  },
+  "author": "Element Plus Team",
+  "license": "MIT",
+  "scripts": {
+    "preinstall": "npx only-allow pnpm",
+    "dev": "nuxi dev",
+    "build": "nuxi build",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "preview": "nuxi preview",
+    "start": "node .output/server/index.mjs",
+    "generate": "nuxi generate",
+    "prepare": "nuxi prepare",
+    "typecheck": "vue-tsc --noEmit",
+    "start:build": "pm2 start node --name NuxtApp -- .output/server/index.mjs",
+    "commit": "npx cz-customizable"
+  },
+  "dependencies": {
+    "@element-plus/icons-vue": "^2.3.1",
+    "element-plus": "^2.10.5"
+  },
+  "devDependencies": {
+    "@element-plus/nuxt": "^1.1.4",
+    "@iconify-json/ri": "^1.2.5",
+    "@nuxt/eslint": "^1.7.1",
+    "@nuxtjs/color-mode": "^3.5.2",
+    "@nuxtjs/i18n": "10.0.6",
+    "@pinia/nuxt": "^0.11.2",
+    "@unocss/nuxt": "^66.4.0",
+    "@vueuse/nuxt": "^13.6.0",
+    "consola": "^3.4.2",
+    "crypto-js": "^4.2.0",
+    "eslint": "^9.32.0",
+    "i18n": "0.15.1",
+    "nuxi": "^3.28.0",
+    "nuxt": "^3.19.0",
+    "sass": "^1.89.2",
+    "typescript": "^5.9.2",
+    "vue-tsc": "^3.0.5"
+  },
+  "peerDependencies": {
+    "pinia": "^2.1.6"
+  },
+  "pnpm": {
+    "peerDependencyRules": {
+      "ignoreMissing": [
+        "webpack",
+        "vite",
+        "vue"
+      ]
+    }
+  }
+}
